@@ -1,0 +1,2 @@
+Welcome to the ganjiaping wiki!
+The objective of the documentation： development environment is Windows2007, the development tools is myeclipse9, development of language is java.  With myeclipse9 after open the file, then run it . Need to enter at this time of the principal(p), the number of years(n), annual interest rate(l), the three parameters. And finally leads to the general interest.
