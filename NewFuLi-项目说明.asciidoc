@@ -1,2 +1,11 @@
-开发环境Windows2007,开发工具Myeclipse9,开发语言Java.With myeclipse9 after open the file, then run it . Need to enter at this time of the principal(b), the number of years(n), annual interest rate(l), the three parameters. And finally you can calculate the principal and interest(sum1,sum2).If you know the principal and interest(sum),the number of years(n), annual interest rate(l), And finally you can calculate the principal(b).
+开发环境Windows2007,开发工具Myeclipse9,开发语言Java.
+With myeclipse9 after open the file, then run it . Need to enter at this time of the principal(b), the number of years(n), annual interest rate(l), the three parameters. And finally you can calculate the principal and interest(sum1,sum2).If you know the principal and interest(sum),the number of years(n), annual interest rate(l), And finally you can calculate the principal(b).
 
+用myeclipse9打开这个代码java文件，然后直接运行。控制台会提示你输入这些参数（b,n,l)然后算出参数(sum1,sum2)；接下来继续提示你输入参数（sum,n,l)然后算出参数(b)。类似于：
+请输入您的本金:—— ；请输入您要存储的年数:—— ；请输入年利率: ——。
+然后会算出结果。即：
+您的复利本息和为： ——；您的单利本息和为：——。
+接下来会继续提示你
+请输入您的本息和:—— ；请输入您要存储的年数:—— ；请输入年利率:——。
+然后会算出结果。即：
+您的本金为:__。
