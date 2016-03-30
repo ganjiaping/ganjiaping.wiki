@@ -2,7 +2,7 @@
 
 项目名称：FuLiLatestTest
 
-使用工具：eclipse9
+使用工具：eclipse
 
 使用JDK版本：1.6
 
